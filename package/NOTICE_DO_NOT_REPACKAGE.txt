@@ -1,0 +1,21 @@
+﻿هشدار اعتبار / Credit Notice
+============================
+
+این ماد توسط Team Mr.s0mic فارسی‌سازی و بسته‌بندی شده است.
+حذف لوگو، نام تیم، Build-ID یا بازنشر بدون ذکر اعتبار، دزدیدن اثر محسوب می‌شود.
+
+Build: PUBLIC_HARDENED_v2.1.0
+Build-ID: 9ed36efe-f346-4293-9a62-e79b4f4e81b0
+
+این بسته شامل چند نشانه غیرمخرب و قابل بررسی است:
+- لوگوی منوی اصلی با نشان Mr.s0mic (رمزنگاری‌شده داخل DLL)
+- فایل CREDITS_TEAM_MR_S0MIC.txt و شرایط استفاده در LICENSE_FA_EN.txt
+- فایل‌های _MR_S0MIC_FARSI_MOD_SIGNATURE داخل پوشه بازی پس از نصب
+- مارکرهای Runtime داخل BepInEx/plugins/FarsiMod
+- Build-ID و هش SHA-256 فایل‌های بسته در MOD_MANIFEST_MR_S0MIC.json
+
+این‌ها DRM یا کد مخرب نیستند؛ فقط برای ثبت اعتبار و تشخیص نسخه اصلی هستند.
+شرایط کامل استفاده و بازنشر در LICENSE_FA_EN.txt آمده است.
+
+Team Mr.s0mic
+فارسی‌سازی و بسته‌بندی توسط تیم Mr.s0mic

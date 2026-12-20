@@ -1,0 +1,39 @@
+Third-Party Components - The Murder of Sonic Farsi Mod (Team Mr.s0mic)
+=======================================================================
+
+This fan localization package bundles the following unmodified third-party components.
+Each component remains under its own license; the license texts are in this folder.
+
+1) BepInEx 5.4.23.3
+   Files: BepInExPack/BepInEx/core/BepInEx*.dll, BepInEx.Harmony.dll, HarmonyXInterop.dll, *.xml
+   License: GNU Lesser General Public License v2.1 (see LGPL-2.1.txt)
+   Copyright (C) 2020 BepInEx Team
+   Source: https://github.com/BepInEx/BepInEx
+
+2) UnityDoorstop 4.4.0 (winhttp.dll)
+   Files: BepInExPack/winhttp.dll, doorstop_config.ini, .doorstop_version
+   License: GNU Lesser General Public License v2.1 (see UnityDoorstop-LICENSE.txt)
+   Source: https://github.com/NeighTools/UnityDoorstop
+
+3) HarmonyX (0Harmony.dll, 0Harmony20.dll)
+   License: MIT (see HarmonyX-MIT.txt)
+   Copyright (c) 2020 BepInEx
+   Source: https://github.com/BepInEx/HarmonyX
+
+4) MonoMod (MonoMod.RuntimeDetour.dll, MonoMod.Utils.dll)
+   License: MIT (see MonoMod-MIT.txt)
+   Copyright (c) 2015 - 2020 0x0ade
+   Source: https://github.com/MonoMod/MonoMod
+
+5) Mono.Cecil (Mono.Cecil*.dll)
+   License: MIT (see Mono.Cecil-MIT.txt)
+   Copyright (c) 2008 - 2015 Jb Evain / Copyright (c) 2008 - 2011 Novell, Inc.
+   Source: https://github.com/jbevain/cecil
+
+6) Vazirmatn font (Vazirmatn-Regular.ttf)
+   License: SIL Open Font License 1.1 (see Vazirmatn-OFL.txt)
+   Copyright 2015 The Vazirmatn Project Authors (https://github.com/rastikerdar/vazirmatn)
+
+The Persian localization, runtime plugin, installer scripts, logo and documentation
+are by Team Mr.s0mic and are covered by LICENSE_FA_EN.txt in the package root.
+The Murder of Sonic the Hedgehog and Sonic are properties of SEGA.

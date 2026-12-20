@@ -1,0 +1,93 @@
+﻿فهرست فایل‌های مجاز برای آپلود در GitHub
+The Murder of Sonic the Hedgehog - Persian Localization - Team Mr.s0mic
+نسخه: v2.1.0 | Build: PUBLIC_HARDENED_v2.1.0 | Build-ID: 9ed36efe-f346-4293-9a62-e79b4f4e81b0
+====================================================================
+
+فقط محتویات همین پوشه (github_upload) برای آپلود در GitHub مجاز است.
+همهٔ فایل‌های زیر باید در مخزن آپلود شوند (به‌جز مواردی که با «اختیاری» علامت خورده‌اند):
+
+[ریشهٔ مخزن]
+  .gitignore
+  LICENSE
+  README.md
+  RELEASE_NOTES_v2.1.0_FA.txt
+  The_Murder_of_Sonic_Farsi_Mod_MrS0mic_v2.1.0.zip
+  The_Murder_of_Sonic_Farsi_Mod_MrS0mic_v2.1.0.zip.sha256.txt
+  FILES_TO_UPLOAD.txt  (همین فایل)
+  SHA256SUMS.txt       (هش SHA-256 همهٔ فایل‌های بالا و پوشهٔ package؛ به‌جز خودش)
+
+[پوشهٔ package/ — همان محتوای Extract شدهٔ ZIP]
+  package/BepInExPack/.doorstop_version
+  package/BepInExPack/BepInEx/core/0Harmony.dll
+  package/BepInExPack/BepInEx/core/0Harmony.xml
+  package/BepInExPack/BepInEx/core/0Harmony20.dll
+  package/BepInExPack/BepInEx/core/BepInEx.dll
+  package/BepInExPack/BepInEx/core/BepInEx.Harmony.dll
+  package/BepInExPack/BepInEx/core/BepInEx.Harmony.xml
+  package/BepInExPack/BepInEx/core/BepInEx.Preloader.dll
+  package/BepInExPack/BepInEx/core/BepInEx.Preloader.xml
+  package/BepInExPack/BepInEx/core/BepInEx.xml
+  package/BepInExPack/BepInEx/core/HarmonyXInterop.dll
+  package/BepInExPack/BepInEx/core/Mono.Cecil.dll
+  package/BepInExPack/BepInEx/core/Mono.Cecil.Mdb.dll
+  package/BepInExPack/BepInEx/core/Mono.Cecil.Pdb.dll
+  package/BepInExPack/BepInEx/core/Mono.Cecil.Rocks.dll
+  package/BepInExPack/BepInEx/core/MonoMod.RuntimeDetour.dll
+  package/BepInExPack/BepInEx/core/MonoMod.RuntimeDetour.xml
+  package/BepInExPack/BepInEx/core/MonoMod.Utils.dll
+  package/BepInExPack/BepInEx/core/MonoMod.Utils.xml
+  package/BepInExPack/BepInEx/plugins/FarsiMod/FarsiRuntimePlugin.dll
+  package/BepInExPack/changelog.txt
+  package/BepInExPack/doorstop_config.ini
+  package/BepInExPack/fonts/Vazirmatn-Regular.ttf
+  package/BepInExPack/winhttp.dll
+  package/BUG_REPORT_TEMPLATE_FA.txt
+  package/CHECK_STATUS.ps1
+  package/CLEAN_AND_VERIFY.ps1
+  package/COLLECT_TEST_REPORT.ps1
+  package/CREDITS_TEAM_MR_S0MIC.txt
+  package/INSTALL_MOD.ps1
+  package/INSTALLER_UI.ps1
+  package/LICENSE_FA_EN.txt
+  package/licenses/HarmonyX-MIT.txt
+  package/licenses/LGPL-2.1.txt
+  package/licenses/Mono.Cecil-MIT.txt
+  package/licenses/MonoMod-MIT.txt
+  package/licenses/THIRD_PARTY_NOTICES.txt
+  package/licenses/UnityDoorstop-LICENSE.txt
+  package/licenses/Vazirmatn-OFL.txt
+  package/MOD_MANIFEST_MR_S0MIC.json
+  package/NOTICE_DO_NOT_REPACKAGE.txt
+  package/README_FA.txt
+  package/RUN_INSTALL.bat
+  package/TESTER_GUIDE_FA.txt
+  package/UNINSTALL_MOD.ps1
+
+تعداد کل فایل‌های این پوشه: 53 فایل (۸ فایل در ریشه + ۴۵ فایل در package)
+
+نکته: اگر فقط می‌خواهی مخزن سبک‌تر باشد، پوشهٔ package/ اختیاری است؛ ولی اگر آن را حذف کردی، لینک‌های README به package/licenses و package/ را هم اصلاح کن. توصیه می‌شود هر ۵۳ فایل همان‌طور که هستند آپلود شوند.
+
+====================================================================
+هرگز این فایل‌ها/پوشه‌ها را آپلود، Commit یا Push نکن:
+  - author_build\\keys\\master.key            (کلید رمزنگاری)
+  - author_build\\src\\...                    (سورس C#، قالب اسکریپت‌ها و مستندات، لایسنس‌ها)
+  - author_build\\tools\\...                  (Roslyn/csc.exe، PayloadPacker.exe و سورس آن)
+  - author_build\\data\\...                   (story_raw_fa.json، translations.tsv، start_menu_logo.png، CSVهای مرجع)
+  - author_build\\build\\...                  (BuildSecrets.cs، payload.bin، compile_plugin.rsp، لاگ‌ها)
+  - author_build\\BUILD_AND_PACKAGE.ps1
+  - author_build\\README_BUILD_FA.txt
+  - PROMPT_GITHUB_UPLOAD_FA.txt
+  - هر فایل دیگری خارج از پوشهٔ github_upload
+
+ممنوعه‌های داخل خود بستهٔ عمومی (نباید در github_upload هم باشند):
+  master.key، *.cs، Roslyn، csc.exe، PayloadPacker، payload.bin، BuildSecrets.cs،
+  story_raw_fa.json، translations.tsv، *.csv، *.png، FarsiRuntimePlugin.cs
+
+بررسی سریع امنیت قبل از Push (در PowerShell، داخل پوشهٔ github_upload):
+  Get-ChildItem -Recurse -File | Where-Object { $_.Name -match 'master\.key|\.cs$|\.csv$|\.png$|payload\.bin|BuildSecrets|PayloadPacker|csc\.exe|Roslyn|story_raw_fa|translations\.tsv' }
+  (خروجی باید خالی باشد.)
+
+بررسی هش فایل ZIP (در PowerShell، داخل پوشهٔ github_upload):
+  (Get-FileHash .\\The_Murder_of_Sonic_Farsi_Mod_MrS0mic_v2.1.0.zip -Algorithm SHA256).Hash.ToLower()
+  مقدار درست: cd1eaa6b0141c1af7ce54439cf224986531327652b2c8dff112dc4fc14c8a810
+
