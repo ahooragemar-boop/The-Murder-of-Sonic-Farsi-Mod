@@ -1,6 +1,6 @@
 <div dir="rtl">
 
-# ماد فارسی The Murder of Sonic the Hedgehog — Team Mr.s0mic
+# The Murder of Sonic the Hedgehog — ماد فارسی | Team Mr.s0mic & Team Sonic Nexus
 
 فارسی‌سازی غیررسمی و رایگان بازی **The Murder of Sonic the Hedgehog** برای ویندوز (نسخه Steam).
 
